@@ -12,9 +12,11 @@ A Github copilot CLI clone using Spring AI, implementing an interactive console 
 
 ## Prerequisites
 
-- Java 17 or higher
+- Java 25 or higher
 - Maven 3.6+
 - OpenAI API key
+
+The optional `tools` profile exposes local file-reading and shell-command tools to the model. Shell commands run with the application's user permissions and are not sandboxed or subject to an approval prompt; enable this profile only in a trusted, isolated environment.
 
 ## Setup
 
@@ -79,8 +81,8 @@ Once the application starts, you'll be presented with an interactive console pro
 
 ## Technologies Used
 
-- Spring Boot 3.5.9
-- Picocli 4.7.5 (for command parsing)
+- Spring Boot 3.5.10
+- JLine 3.30.0
 - Spring AI 1.1.2
 - OpenAI GPT-4o-mini
 
